@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Agent Pipeline">
+  <defs>
+    <linearGradient id="agent-pipeline-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#8E70FF" />
+      <stop offset="100%" stop-color="#6D4AFF" />
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="128" fill="#121215" />
+  <rect x="32" y="32" width="448" height="448" rx="96" fill="url(#agent-pipeline-grad)" />
+  <path d="M280 96L160 272H272L232 416L352 240H240L280 96Z" fill="#FFFFFF" />
+</svg>

@@ -65,6 +65,16 @@ export const servicesByCategory: Record<string, CategoryDefinition> = {
         logo: '/ngrok-logo.jxl',
         url: 'https://ngrok.piradata.dev',
       },
+      games: {
+        title: 'Games',
+        logo: '/games-logo.svg',
+        url: 'https://games.local.piradata.dev',
+      },
+      agentPipeline: {
+        title: 'Agent Pipeline',
+        logo: '/agent-pipeline-logo.svg',
+        url: 'https://agent-pipeline.local.piradata.dev',
+      },
     },
   },
   admin: {

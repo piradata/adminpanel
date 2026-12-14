@@ -177,6 +177,11 @@ export const servicesByCategory: Record<string, CategoryDefinition> = {
             logo: '/lidarr-logo.jxl',
             url: 'https://lidarr.local.piradata.dev',
           },
+          chaptarr: {
+            title: 'Chaptarr',
+            logo: '/chaptarr-logo.png',
+            url: 'https://chaptarr.local.piradata.dev',
+          },
           bazarr: {
             title: 'Bazarr',
             logo: '/bazarr-logo.jxl',
